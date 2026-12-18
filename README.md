@@ -35,6 +35,10 @@ Grado en Trabajo Social - Universidad de Cádiz.
 
 ## Declaración de uso de IA
 
-Hemos utilizado ChatGPT para elaborar el cuestionario, preparar las fórmulas, redactar el borrador del informe y elaborar el README. También hemos utilizado Gamma para diseñar la presentación.
+Para realizar esta investigación hemos utilizado Google Forms para elaborar el cuestionario y recoger las respuestas, Google Sheets para organizar los datos, calcular los porcentajes y realizar los gráficos, Microsoft Word para elaborar el informe y Zotero para gestionar las referencias bibliográficas en formato APA 7.
+
+Además, hemos utilizado Gamma para diseñar la presentación y GitHub para publicar los resultados de nuestra investigación mediante Markdown.
+
+También hemos recurrido a ChatGPT como herramienta de apoyo durante la elaboración del trabajo, revisando los resultados y el contenido final.
 
 Hemos recogido las respuestas y revisado los datos, los gráficos y el contenido final de la investigación.
